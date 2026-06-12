@@ -12,7 +12,14 @@
 /packages/
 /project-settings.user.json
 /releases/
+/theme-cache/
 *.mpr.lock
 *.mpr.bak
 /vendorlib/temp/
 .DS_Store
+/app.mpr.bak
+/app.mpr.lock
+/nativemobile/builds/
+/.svn/
+/mprcontents/mprjournal*
+data-snapshot.zip
